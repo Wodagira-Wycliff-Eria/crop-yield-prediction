@@ -1,0 +1,6 @@
+Problem Statement
+Smallholder farmers in East Africa face challenges such as unpredictable weather, pest and disease outbreaks, declining soil fertility, and limited access to data-driven agricultural insights. Although large amounts of agricultural data are available, they are rarely transformed into practical tools that help farmers improve productivity and reduce risks. This contributes to lower yields, reduced incomes, and food insecurity across the region.
+
+Proposed Solution
+Akili Za Kesho Ventures will develop an AI-Powered Crop Yield Prediction and Smart Farming System that uses Artificial Intelligence, Machine Learning, and Data Science to support informed farming decisions.
+The platform will leverage Artificial Intelligence, Machine Learning, and Data Science to predict crop yields using weather, soil, and historical farm data, provide climate and weather forecasts to support effective farm planning, detect pests and diseases through AI-powered image analysis, recommend optimal farming practices such as irrigation and fertilizer application, and deliver real-time insights and recommendations through an intuitive web and mobile dashboard accessible to farmers and other agricultural stakeholders.
